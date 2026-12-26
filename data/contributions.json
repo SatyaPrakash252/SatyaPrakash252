@@ -1,6 +1,6 @@
 {
   "username": "SatyaPrakash252",
-  "generated_at": "2026-12-25T13:41:52.337564+00:00",
+  "generated_at": "2026-12-26T12:57:57.991589+00:00",
   "days": [
     {
       "date": "2025-12-21",
@@ -1068,21 +1068,21 @@
     },
     {
       "date": "2026-05-22",
-      "level": 3,
+      "level": 2,
       "count": 12,
       "row": 5,
       "col": 21
     },
     {
       "date": "2026-05-23",
-      "level": 2,
+      "level": 1,
       "count": 6,
       "row": 6,
       "col": 21
     },
     {
       "date": "2026-05-24",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 0,
       "col": 22
@@ -1110,7 +1110,7 @@
     },
     {
       "date": "2026-05-28",
-      "level": 4,
+      "level": 3,
       "count": 18,
       "row": 4,
       "col": 22
@@ -1397,7 +1397,7 @@
     },
     {
       "date": "2026-07-08",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 3,
       "col": 28
@@ -1439,14 +1439,14 @@
     },
     {
       "date": "2026-07-14",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 2,
       "col": 29
     },
     {
       "date": "2026-07-15",
-      "level": 3,
+      "level": 2,
       "count": 10,
       "row": 3,
       "col": 29
@@ -1467,14 +1467,14 @@
     },
     {
       "date": "2026-07-18",
-      "level": 4,
+      "level": 2,
       "count": 13,
       "row": 6,
       "col": 29
     },
     {
       "date": "2026-07-19",
-      "level": 3,
+      "level": 2,
       "count": 10,
       "row": 0,
       "col": 30
@@ -1523,7 +1523,7 @@
     },
     {
       "date": "2026-07-26",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 0,
       "col": 31
@@ -1544,7 +1544,7 @@
     },
     {
       "date": "2026-07-29",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 3,
       "col": 31
@@ -1817,7 +1817,7 @@
     },
     {
       "date": "2026-09-06",
-      "level": 2,
+      "level": 1,
       "count": 6,
       "row": 0,
       "col": 37
@@ -1859,14 +1859,14 @@
     },
     {
       "date": "2026-09-12",
-      "level": 2,
+      "level": 1,
       "count": 7,
       "row": 6,
       "col": 37
     },
     {
       "date": "2026-09-13",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 0,
       "col": 38
@@ -1922,7 +1922,7 @@
     },
     {
       "date": "2026-09-21",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 1,
       "col": 39
@@ -2391,7 +2391,7 @@
     },
     {
       "date": "2026-11-27",
-      "level": 2,
+      "level": 1,
       "count": 6,
       "row": 5,
       "col": 48
@@ -2426,7 +2426,7 @@
     },
     {
       "date": "2026-12-02",
-      "level": 2,
+      "level": 1,
       "count": 5,
       "row": 3,
       "col": 49
@@ -2447,14 +2447,14 @@
     },
     {
       "date": "2026-12-05",
-      "level": 4,
+      "level": 3,
       "count": 17,
       "row": 6,
       "col": 49
     },
     {
       "date": "2026-12-06",
-      "level": 4,
+      "level": 3,
       "count": 16,
       "row": 0,
       "col": 50
@@ -2468,7 +2468,7 @@
     },
     {
       "date": "2026-12-08",
-      "level": 3,
+      "level": 2,
       "count": 11,
       "row": 2,
       "col": 50
@@ -2587,22 +2587,29 @@
     },
     {
       "date": "2026-12-25",
-      "level": 3,
-      "count": 9,
+      "level": 4,
+      "count": 28,
       "row": 5,
+      "col": 52
+    },
+    {
+      "date": "2026-12-26",
+      "level": 1,
+      "count": 2,
+      "row": 6,
       "col": 52
     }
   ],
   "stats": {
-    "total_last_year": 406,
-    "current_streak": 11,
+    "total_last_year": 427,
+    "current_streak": 12,
     "longest_streak": 102,
     "best_day": {
-      "date": "2026-05-28",
+      "date": "2026-12-25",
       "level": 4,
-      "count": 18,
-      "row": 4,
-      "col": 22
+      "count": 28,
+      "row": 5,
+      "col": 52
     }
   }
 }
